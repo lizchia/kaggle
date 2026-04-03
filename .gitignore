@@ -1,0 +1,7 @@
+logs/
+data/
+saved_models/
+submissions/
+project.conf
+__pycache__/
+grid_search_logreg.py
